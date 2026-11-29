@@ -1,6 +1,6 @@
 {
   "abi": "x86",
-  "generated_utc": "2026-11-21T14:39:40Z",
+  "generated_utc": "2026-11-29T16:34:03Z",
   "policy": "All files are fetched at build time from the official upstream listed below, never from a device. Audit: re-fetch the pinned sources, extract, and compare the file sha256 values.",
   "sources": [
     {"type": "termux-deb", "package": "jq", "version": "1.8.2", "url": "https://packages.termux.dev/apt/termux-main/pool/main/j/jq/jq_1.8.2_i686.deb", "deb_sha256": "cbe870ae85894415766d84757cf607ccc138c9720c94e6dce3e3feb93ae5456e"},

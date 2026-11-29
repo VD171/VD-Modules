@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1795963023.215061
+    "timestamp": 1795970259.242641
   },
   "modules": [
     {
@@ -249,13 +249,13 @@
     {
       "id": "vdinstaller",
       "name": "VDInstaller",
-      "version": "v1.04",
-      "versionCode": 10400,
+      "version": "v1.04.1",
+      "versionCode": 10401,
       "author": "VD171",
       "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
       "verified": true,
       "added": 0,
-      "timestamp": 1795712750.0,
+      "timestamp": 1795970052.0,
       "size": 4026709,
       "permissions": [
         "magisk.permission.SERVICE",
@@ -278,14 +278,6 @@
       },
       "versions": [
         {
-          "timestamp": 1795271987.0,
-          "version": "v1.02",
-          "versionCode": 10200,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.02_10200.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.02_10200.md",
-          "size": 4003289
-        },
-        {
           "timestamp": 1795556551.0,
           "version": "v1.03",
           "versionCode": 10300,
@@ -299,6 +291,14 @@
           "versionCode": 10400,
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.04_10400.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.04_10400.md",
+          "size": 4026709
+        },
+        {
+          "timestamp": 1795970052.0,
+          "version": "v1.04.1",
+          "versionCode": 10401,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.04.1_10401.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.04.1_10401.md",
           "size": 4026709
         }
       ]

@@ -3,14 +3,6 @@
   "timestamp": 1794363697.0,
   "versions": [
     {
-      "timestamp": 1795281990.0,
-      "version": "v6.17-vd",
-      "versionCode": 61700,
-      "zipUrl": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.17-vd_61700.zip",
-      "changelog": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.17-vd_61700.md",
-      "size": 872194
-    },
-    {
       "timestamp": 1795547553.0,
       "version": "v6.18-vd",
       "versionCode": 61800,
@@ -25,6 +17,14 @@
       "zipUrl": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.19-vd_61900.zip",
       "changelog": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.19-vd_61900.md",
       "size": 892267
+    },
+    {
+      "timestamp": 1796168420.0,
+      "version": "v6.20-vd",
+      "versionCode": 602000,
+      "zipUrl": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.20-vd_602000.zip",
+      "changelog": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.20-vd_602000.md",
+      "size": 898504
     }
   ]
 }

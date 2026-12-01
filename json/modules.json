@@ -9,21 +9,21 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1796148870.381424
+    "timestamp": 1796169573.082214
   },
   "modules": [
     {
       "id": "COPG-VD",
       "name": "COPG-VD",
-      "version": "v6.19-vd",
-      "versionCode": 61900,
+      "version": "v6.20-vd",
+      "versionCode": 602000,
       "author": "fork by VD171",
       "description": "Spoof your device.",
       "added": 1794586064,
       "support": "https://t.me/Priv8_VD",
       "verified": true,
-      "timestamp": 1795713101.0,
-      "size": 892267,
+      "timestamp": 1796168420.0,
+      "size": 898504,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -50,14 +50,6 @@
       },
       "versions": [
         {
-          "timestamp": 1795281990.0,
-          "version": "v6.17-vd",
-          "versionCode": 61700,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.17-vd_61700.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.17-vd_61700.md",
-          "size": 872194
-        },
-        {
           "timestamp": 1795547553.0,
           "version": "v6.18-vd",
           "versionCode": 61800,
@@ -72,6 +64,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.19-vd_61900.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.19-vd_61900.md",
           "size": 892267
+        },
+        {
+          "timestamp": 1796168420.0,
+          "version": "v6.20-vd",
+          "versionCode": 602000,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.20-vd_602000.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.20-vd_602000.md",
+          "size": 898504
         }
       ]
     },

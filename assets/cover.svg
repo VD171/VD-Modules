@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="512" viewBox="0 0 1280 512" role="img" aria-label="VD Modules: the home of VD171's Android ecosystem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121a2b"/>
+      <stop offset="1" stop-color="#0d1220"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="14%" r="62%">
+      <stop offset="0" stop-color="#e7b84e" stop-opacity="0.17"/>
+      <stop offset="0.6" stop-color="#e7b84e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="512" fill="url(#bg)"/>
+  <rect width="1280" height="512" fill="url(#grid)"/>
+  <rect width="1280" height="512" fill="url(#glow)"/>
+
+  <!-- module tiles motif, right side -->
+  <g opacity="0.5">
+    <rect x="958" y="176" width="150" height="150" rx="18" fill="#151c2e" stroke="#273350" stroke-width="2"/>
+    <rect x="1024" y="110" width="150" height="150" rx="18" fill="#161f33" stroke="#2c3b5c" stroke-width="2"/>
+    <rect x="1024" y="242" width="150" height="150" rx="18" fill="#141b2c" stroke="#243150" stroke-width="2"/>
+    <rect x="1086" y="182" width="52" height="7" rx="3.5" fill="#e7b84e"/>
+    <rect x="1086" y="200" width="78" height="6" rx="3" fill="#2c3b5c"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="90" y="236" font-family="monospace" font-size="100" font-weight="700" letter-spacing="-3">
+    <tspan fill="#e7b84e">VD</tspan><tspan fill="#e8ebf3"> Modules</tspan>
+  </text>
+  <rect x="95" y="266" width="132" height="5" rx="2.5" fill="#e7b84e"/>
+
+  <!-- tagline -->
+  <text x="97" y="326" font-family="sans-serif" font-size="33" fill="#cdd4e3">The home of VD171's Android ecosystem</text>
+
+  <!-- categories -->
+  <text x="97" y="378" font-family="monospace" font-size="23" fill="#8a94ab"><tspan>root modules</tspan><tspan dx="30">apps</tspan><tspan dx="30">firmware</tspan><tspan dx="30">kernel</tspan><tspan dx="30">datasets</tspan><tspan dx="30">tools</tspan></text>
+
+  <!-- mmrl mark -->
+  <rect x="97" y="414" width="236" height="46" rx="23" fill="#151c2e" stroke="#273350"/>
+  <circle cx="126" cy="437" r="6" fill="#e7b84e"/>
+  <text x="144" y="444" font-family="sans-serif" font-size="20" fill="#cdd4e3">MMRL compatible</text>
+</svg>

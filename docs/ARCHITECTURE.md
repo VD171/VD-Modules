@@ -95,11 +95,6 @@ carry a per-version `.md` once the source advertises it. The empty entries age
 out of the trailing window on their own, they are expected, not a defect, and do
 not need backfilling.
 
-## Hosting note
-
-The pipeline runs on GitHub Actions and publishes to GitHub Pages, so the
-automated feed advances on the GitHub remote.
-
 ---
 
 ```

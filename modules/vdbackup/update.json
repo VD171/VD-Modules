@@ -3,14 +3,6 @@
   "timestamp": 1794891192.0,
   "versions": [
     {
-      "timestamp": 1795790742.0,
-      "version": "v1.19",
-      "versionCode": 11900,
-      "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.19_11900.zip",
-      "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.19_11900.md",
-      "size": 65442142
-    },
-    {
       "timestamp": 1796135097.0,
       "version": "v1.20",
       "versionCode": 102000,
@@ -25,6 +17,14 @@
       "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.21_102100.zip",
       "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.21_102100.md",
       "size": 65468631
+    },
+    {
+      "timestamp": 1796306308.0,
+      "version": "v1.22",
+      "versionCode": 102200,
+      "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.22_102200.zip",
+      "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.22_102200.md",
+      "size": 65582704
     }
   ]
 }

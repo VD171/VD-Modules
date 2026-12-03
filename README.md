@@ -101,7 +101,7 @@ For the Motorola Edge 60 Neo (vienna, XT2509-1).
 |---|---|---|---|
 | **vienna-firmware** | Stock firmware for the Motorola Edge 60 Neo. | [Repo](https://github.com/VD171/vienna-firmware) | [Thread](https://xdaforums.com/t/guide-rooting-how-to-root-motorola-60-edge-neo-5g-xt2509-1-vienna.4798267/) |
 | **vienna-kernel-source** | Kernel source for the device (MT6878). | [Repo](https://github.com/VD171/vienna-kernel-source) | [Thread](https://xdaforums.com/t/guide-rooting-how-to-root-motorola-60-edge-neo-5g-xt2509-1-vienna.4798267/) |
-| **vienna-kernel-build** | A reproducible build pipeline for the vienna kernel. | [Repo](https://github.com/VD171/vienna-kernel-build) | n/a |
+| **vienna-kernel-build** | A reproducible build pipeline for the vienna kernel. | [Repo](https://github.com/VD171/vienna-kernel-build) | [Thread](https://xdaforums.com/t/guide-rooting-how-to-root-motorola-60-edge-neo-5g-xt2509-1-vienna.4798267/) |
 
 ### Datasets and tools
 
@@ -117,7 +117,7 @@ These are maintained by **[@VictorGabriel7Dev](https://github.com/VictorGabriel7
 | Project | What it is | GitHub |
 |---|---|---|
 | **VDLiveUpdate** | The flashless, incremental, content-addressed self-update engine (VDLU) embedded into the flashable modules. | [Repo](https://github.com/VD171/VDLiveUpdate) |
-| **VD Modules** | This repository: the MMRL / WebUI-X catalog and the live VDLU feed. | [Repo](https://github.com/VD171/VD-Modules) |
+| **VD Modules** | This repository: the MMRL / WebUI-X catalog and the live VDLU feed. | [Repo](https://github.com/VD171/VD-Modules) · [VDLU feed](https://github.com/VD171/VD-Modules/tree/vdlu-feed) |
 
 ## How updates reach you
 

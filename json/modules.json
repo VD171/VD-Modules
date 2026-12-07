@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1796618682.810952
+    "timestamp": 1796665092.760269
   },
   "modules": [
     {
@@ -40,7 +40,7 @@
         "zygisk": true,
         "webroot": true
       },
-      "stars": 189,
+      "stars": 190,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794586064,
@@ -78,14 +78,14 @@
     {
       "id": "vdbackup",
       "name": "VDBackup",
-      "version": "v1.22",
-      "versionCode": 102200,
+      "version": "v1.22.1",
+      "versionCode": 102201,
       "author": "VD171",
       "description": "Full app and data backup & restore.",
       "verified": true,
       "added": 0,
-      "timestamp": 1796306308.0,
-      "size": 65582704,
+      "timestamp": 1796657272.0,
+      "size": 65589663,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -100,7 +100,7 @@
         "webroot": true,
         "apks": true
       },
-      "stars": 116,
+      "stars": 119,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -109,14 +109,6 @@
         "build_metadata": "https://vd171.github.io/VD-Modules/modules/vdbackup/track.yaml"
       },
       "versions": [
-        {
-          "timestamp": 1796135097.0,
-          "version": "v1.20",
-          "versionCode": 102000,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.20_102000.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.20_102000.md",
-          "size": 65468738
-        },
         {
           "timestamp": 1796148578.0,
           "version": "v1.21",
@@ -132,6 +124,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.22_102200.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.22_102200.md",
           "size": 65582704
+        },
+        {
+          "timestamp": 1796657272.0,
+          "version": "v1.22.1",
+          "versionCode": 102201,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.22.1_102201.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.22.1_102201.md",
+          "size": 65589663
         }
       ]
     },
@@ -158,7 +158,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 29,
+      "stars": 30,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794698472,
@@ -211,7 +211,7 @@
       "features": {
         "webroot": true
       },
-      "stars": 158,
+      "stars": 159,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794619623,

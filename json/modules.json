@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1796672736.593338
+    "timestamp": 1796675362.733829
   },
   "modules": [
     {
@@ -78,14 +78,14 @@
     {
       "id": "vdbackup",
       "name": "VDBackup",
-      "version": "v1.22.1",
-      "versionCode": 102201,
+      "version": "v1.23",
+      "versionCode": 102300,
       "author": "VD171",
       "description": "Full app and data backup & restore.",
       "verified": true,
       "added": 0,
-      "timestamp": 1796657272.0,
-      "size": 65589663,
+      "timestamp": 1796674658.0,
+      "size": 65612301,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -100,7 +100,7 @@
         "webroot": true,
         "apks": true
       },
-      "stars": 119,
+      "stars": 120,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -109,14 +109,6 @@
         "build_metadata": "https://vd171.github.io/VD-Modules/modules/vdbackup/track.yaml"
       },
       "versions": [
-        {
-          "timestamp": 1796148578.0,
-          "version": "v1.21",
-          "versionCode": 102100,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.21_102100.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.21_102100.md",
-          "size": 65468631
-        },
         {
           "timestamp": 1796306308.0,
           "version": "v1.22",
@@ -132,6 +124,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.22.1_102201.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.22.1_102201.md",
           "size": 65589663
+        },
+        {
+          "timestamp": 1796674658.0,
+          "version": "v1.23",
+          "versionCode": 102300,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.23_102300.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.23_102300.md",
+          "size": 65612301
         }
       ]
     },
@@ -249,14 +249,14 @@
     {
       "id": "vdinstaller",
       "name": "VDInstaller",
-      "version": "v1.07",
-      "versionCode": 100700,
+      "version": "v1.08",
+      "versionCode": 100800,
       "author": "VD171",
       "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
       "verified": true,
       "added": 0,
-      "timestamp": 1796672356.0,
-      "size": 4101372,
+      "timestamp": 1796675249.0,
+      "size": 4101783,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -278,14 +278,6 @@
       },
       "versions": [
         {
-          "timestamp": 1796147386.0,
-          "version": "v1.05.1",
-          "versionCode": 100501,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.05.1_100501.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.05.1_100501.md",
-          "size": 4062645
-        },
-        {
           "timestamp": 1796297269.0,
           "version": "v1.06",
           "versionCode": 100600,
@@ -300,6 +292,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.07_100700.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.07_100700.md",
           "size": 4101372
+        },
+        {
+          "timestamp": 1796675249.0,
+          "version": "v1.08",
+          "versionCode": 100800,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.08_100800.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.08_100800.md",
+          "size": 4101783
         }
       ]
     }

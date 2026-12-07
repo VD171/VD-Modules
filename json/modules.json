@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1796665092.760269
+    "timestamp": 1796672736.593338
   },
   "modules": [
     {
@@ -249,14 +249,14 @@
     {
       "id": "vdinstaller",
       "name": "VDInstaller",
-      "version": "v1.06",
-      "versionCode": 100600,
+      "version": "v1.07",
+      "versionCode": 100700,
       "author": "VD171",
       "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
       "verified": true,
       "added": 0,
-      "timestamp": 1796297269.0,
-      "size": 4095082,
+      "timestamp": 1796672356.0,
+      "size": 4101372,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -278,14 +278,6 @@
       },
       "versions": [
         {
-          "timestamp": 1796105852.0,
-          "version": "v1.05",
-          "versionCode": 100500,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.05_100500.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.05_100500.md",
-          "size": 4062557
-        },
-        {
           "timestamp": 1796147386.0,
           "version": "v1.05.1",
           "versionCode": 100501,
@@ -300,6 +292,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.06_100600.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.06_100600.md",
           "size": 4095082
+        },
+        {
+          "timestamp": 1796672356.0,
+          "version": "v1.07",
+          "versionCode": 100700,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.07_100700.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.07_100700.md",
+          "size": 4101372
         }
       ]
     }

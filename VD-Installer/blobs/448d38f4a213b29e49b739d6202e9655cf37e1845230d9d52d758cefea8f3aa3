@@ -1,6 +1,6 @@
 {
   "abi": "armeabi-v7a",
-  "generated_utc": "2026-12-01T17:49:31Z",
+  "generated_utc": "2026-12-07T20:27:17Z",
   "policy": "All files are fetched at build time from the official upstream listed below, never from a device. Audit: re-fetch the pinned sources, extract, and compare the file sha256 values.",
   "sources": [
     {"type": "termux-deb", "package": "jq", "version": "1.8.2", "url": "https://packages.termux.dev/apt/termux-main/pool/main/j/jq/jq_1.8.2_arm.deb", "deb_sha256": "24d675c1f7ac018569639653c183c0f32b7043412ac4e5c1ba0375d667abb496"},

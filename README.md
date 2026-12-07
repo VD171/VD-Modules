@@ -10,6 +10,7 @@
 
    Site           : https://vd171.ru
    Site           : https://vd.priv8.ru
+   Site           : https://vd171.github.io/VD-Modules/
    Source         : https://github.com/VD171/VD-Modules
    GitHub         : @VD171 https://github.com/VD171
    XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
@@ -149,10 +150,16 @@ This repository is a static MMRL feed: its index and per-module metadata live as
 - **[build.prop](https://github.com/VictorGabriel7Dev/build.prop)** by **[@VictorGabriel7Dev](https://github.com/VictorGabriel7Dev)**: a dataset of real Pixel `build.prop` fingerprints (fork of [@T3SL4](https://github.com/0x11DFE)).
 - **[mtproto-store](https://github.com/VictorGabriel7Dev/mtproto-store)** by **[@VictorGabriel7Dev](https://github.com/VictorGabriel7Dev)**: use Telegram as an object store from a tiny Go CLI.
 
+## Related
+
+- [RootDetected](https://t.me/RootDetected) on Telegram.
+- The VD-Infos [catalog](https://github.com/VD171/VD-Infos/blob/main/CATALOG.md) ([Portuguese](https://github.com/VD171/VD-Infos/blob/main/CATALOG.pt.md)).
+
 ## Contacts
 
 - https://vd171.ru
 - https://vd.priv8.ru
+- https://vd171.github.io/VD-Modules/
 - **Telegram:** @VD_Priv8 https://t.me/VD_Priv8
 - **Channel:** @Priv8_VD https://t.me/Priv8_VD
 - **Discord:** @VD.Priv8 https://discord.com/users/1296831918989639721

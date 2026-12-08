@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1796750148.299658
+    "timestamp": 1796762454.256273
   },
   "modules": [
     {
@@ -196,14 +196,14 @@
     {
       "id": "vdgoogle",
       "name": "VD Google",
-      "version": "v1.16.1",
-      "versionCode": 20,
+      "version": "v1.16.2",
+      "versionCode": 101602,
       "author": "VD171",
       "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. No internet. Open the WebUI from your root manager.",
       "added": 1794619623,
       "verified": true,
-      "timestamp": 1795971577.0,
-      "size": 4812447,
+      "timestamp": 1796762357.0,
+      "size": 4812700,
       "permissions": [
         "kernelsu.permission.WEBUI",
         "mmrl.permission.WEBUI_CONFIG"
@@ -221,14 +221,6 @@
       },
       "versions": [
         {
-          "timestamp": 1794920620.0,
-          "version": "v1.15",
-          "versionCode": 18,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.15_18.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.15_18.md",
-          "size": 2378100
-        },
-        {
           "timestamp": 1795556294.0,
           "version": "v1.16",
           "versionCode": 19,
@@ -243,6 +235,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16.1_20.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16.1_20.md",
           "size": 4812447
+        },
+        {
+          "timestamp": 1796762357.0,
+          "version": "v1.16.2",
+          "versionCode": 101602,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16.2_101602.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16.2_101602.md",
+          "size": 4812700
         }
       ]
     },

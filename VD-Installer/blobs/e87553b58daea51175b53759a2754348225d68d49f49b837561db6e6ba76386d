@@ -11,6 +11,7 @@
 #
 #  Site           : https://vd171.ru
 #  Site           : https://vd.priv8.ru
+#  Site           : https://vd171.github.io/VD-Modules/
 #  Source         : https://github.com/VD171/VD-Installer
 #  GitHub         : @VD171 https://github.com/VD171
 #  XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
@@ -20,18 +21,8 @@
 #  Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
 #  E-mail         : vd.priv8@pm.me
 # ======================================================================
-MODDIR=${0%/*}
 
-for _m in /data/adb/vdinstaller/.staging/*; do
-  [ -e "$_m" ] || continue
-  rm -rf "/data/local/tmp/.${_m##*/}" "$_m" 2>/dev/null
-done
-rm -rf /data/local/tmp/.sx7.* 2>/dev/null
-
-sh "$MODDIR/scripts/helper.sh" sysmount-migrate >/dev/null 2>&1
-sh "$MODDIR/scripts/helper.sh" sysmount-gc >/dev/null 2>&1
-
-# VDInstaller is LIVE-pure (WebUI + scripts + bundled binaries under the module dir; no mount,
-# no Zygisk, no sepolicy), so there is no runtime daemon. The only boot work is the VDLU
-# flashless self-update check: detached, backgrounded, and a no-op when no feed is reachable.
-[ -x "$MODDIR/vdlu/update.sh" ] && setsid sh "$MODDIR/vdlu/update.sh" boot >/dev/null 2>&1 &
+# Remove only the module's transient runtime state. Keep config.json and the VDLU state so a
+# reinstall remembers the user's install-source / verifier preferences. Apps this module
+# installed are NEVER touched (they are real installs owned by the system, not by us).
+rm -rf /data/adb/vdinstaller/logs /data/adb/vdinstaller/staging

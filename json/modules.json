@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1796793507.353728
+    "timestamp": 1796836529.780947
   },
   "modules": [
     {
@@ -40,7 +40,7 @@
         "zygisk": true,
         "webroot": true
       },
-      "stars": 192,
+      "stars": 193,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794586064,
@@ -100,7 +100,7 @@
         "webroot": true,
         "apks": true
       },
-      "stars": 121,
+      "stars": 120,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -158,7 +158,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 30,
+      "stars": 31,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794698472,
@@ -196,14 +196,14 @@
     {
       "id": "vdgoogle",
       "name": "VD Google",
-      "version": "v1.16.2",
-      "versionCode": 101602,
+      "version": "v1.16.3",
+      "versionCode": 101603,
       "author": "VD171",
       "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. No internet. Open the WebUI from your root manager.",
       "added": 1794619623,
       "verified": true,
-      "timestamp": 1796762357.0,
-      "size": 4812700,
+      "timestamp": 1796836445.0,
+      "size": 4812702,
       "permissions": [
         "kernelsu.permission.WEBUI",
         "mmrl.permission.WEBUI_CONFIG"
@@ -221,14 +221,6 @@
       },
       "versions": [
         {
-          "timestamp": 1795556294.0,
-          "version": "v1.16",
-          "versionCode": 19,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16_19.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16_19.md",
-          "size": 4812154
-        },
-        {
           "timestamp": 1795971577.0,
           "version": "v1.16.1",
           "versionCode": 20,
@@ -243,6 +235,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16.2_101602.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16.2_101602.md",
           "size": 4812700
+        },
+        {
+          "timestamp": 1796836445.0,
+          "version": "v1.16.3",
+          "versionCode": 101603,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16.3_101603.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16.3_101603.md",
+          "size": 4812702
         }
       ]
     },
@@ -268,7 +268,7 @@
         "sepolicy": true,
         "webroot": true
       },
-      "stars": 37,
+      "stars": 40,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,

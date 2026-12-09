@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1796784979.371206
+    "timestamp": 1796790006.734833
   },
   "modules": [
     {
@@ -138,14 +138,14 @@
     {
       "id": "vddropbear",
       "name": "VD Dropbear",
-      "version": "v1.15.2",
-      "versionCode": 101502,
+      "version": "v1.16",
+      "versionCode": 101600,
       "author": "VD171",
       "description": "Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk. Independent of any other module. Port, binds, host keys, authorized keys, passwords, a hidden version banner and BFU/AFU start behaviour are all set from the WebUI. WARNING: logins default to a ROOT shell.",
       "added": 1794698472,
       "verified": true,
-      "timestamp": 1796144730.0,
-      "size": 2651901,
+      "timestamp": 1796789742.0,
+      "size": 2726717,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -168,14 +168,6 @@
       },
       "versions": [
         {
-          "timestamp": 1795744358.0,
-          "version": "v1.15",
-          "versionCode": 10015,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.15_10015.zip",
-          "changelog": "",
-          "size": 2693146
-        },
-        {
           "timestamp": 1795972134.0,
           "version": "v1.15.1",
           "versionCode": 11501,
@@ -190,6 +182,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.15.2_101502.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.15.2_101502.md",
           "size": 2651901
+        },
+        {
+          "timestamp": 1796789742.0,
+          "version": "v1.16",
+          "versionCode": 101600,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.16_101600.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.16_101600.md",
+          "size": 2726717
         }
       ]
     },
@@ -211,7 +211,7 @@
       "features": {
         "webroot": true
       },
-      "stars": 161,
+      "stars": 162,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794619623,

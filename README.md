@@ -136,11 +136,11 @@ This repository is a static MMRL feed: its index and per-module metadata live as
 ## See also
 
 - **[COPG-VD](https://github.com/VD171/COPG-VD)**: global device fingerprint and Play Integrity spoofing, whole-device with per-app scope and a WebUI.
-- **[VD-Backup](https://github.com/VD171/VD-Backup)**: full app and data backup and restore as root, driven entirely from a WebUI.
-- **[VD-dropbear](https://github.com/VD171/VD-dropbear)**: a standalone, configurable rooted SSH server (Dropbear).
-- **[VD-Google](https://github.com/VD171/VD-Google)**: your Google services (RCS, Wallet, Play Integrity attestations), read on your device through root.
-- **[VD-Installer](https://github.com/VD171/VD-Installer)**: a frictionless root sideload installer for single, batch and split APKs, with a Play Protect verifier toggle and install-source spoofing.
-- **[VD-Infos](https://github.com/VD171/VD-Infos)**: a device method debugger that reads each item through every method that can read it and compares them side by side.
+- **[VDBackup](https://github.com/VD171/VD-Backup)**: full app and data backup and restore as root, driven entirely from a WebUI.
+- **[VDdropbear](https://github.com/VD171/VD-dropbear)**: a standalone, configurable rooted SSH server (Dropbear).
+- **[VDGoogle](https://github.com/VD171/VD-Google)**: your Google services (RCS, Wallet, Play Integrity attestations), read on your device through root.
+- **[VDInstaller](https://github.com/VD171/VD-Installer)**: a frictionless root sideload installer for single, batch and split APKs, with a Play Protect verifier toggle and install-source spoofing.
+- **[VDInfos](https://github.com/VD171/VD-Infos)**: a device method debugger that reads each item through every method that can read it and compares them side by side.
 - **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate)**: a flashless, incremental self-update engine embedded into KernelSU/APatch/Magisk modules.
 - **[deadhand](https://github.com/VD171/deadhand)**: a panic wipe that crypto-shreds FBE keys and factory-resets on a configurable key-hold.
 - **[vdantiroot-susfs](https://github.com/VD171/vdantiroot-susfs)**: a SUSFS LKM companion that hides root through SUSFS.

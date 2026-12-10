@@ -3,14 +3,6 @@
   "timestamp": 1794586893.0,
   "versions": [
     {
-      "timestamp": 1795972134.0,
-      "version": "v1.15.1",
-      "versionCode": 11501,
-      "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.15.1_11501.zip",
-      "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.15.1_11501.md",
-      "size": 2693723
-    },
-    {
       "timestamp": 1796144730.0,
       "version": "v1.15.2",
       "versionCode": 101502,
@@ -25,6 +17,14 @@
       "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.16_101600.zip",
       "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.16_101600.md",
       "size": 2726717
+    },
+    {
+      "timestamp": 1796912611.0,
+      "version": "v1.17",
+      "versionCode": 101700,
+      "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.17_101700.zip",
+      "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.17_101700.md",
+      "size": 2728809
     }
   ]
 }

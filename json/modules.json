@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1797027775.173505
+    "timestamp": 1797028206.929172
   },
   "modules": [
     {
@@ -78,14 +78,14 @@
     {
       "id": "vdbackup",
       "name": "VDBackup",
-      "version": "v1.24",
-      "versionCode": 102400,
+      "version": "v1.25",
+      "versionCode": 102500,
       "author": "VD171",
       "description": "Full app and data backup & restore.",
       "verified": true,
       "added": 0,
-      "timestamp": 1796850362.0,
-      "size": 66256647,
+      "timestamp": 1797027773.0,
+      "size": 66301790,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -110,14 +110,6 @@
       },
       "versions": [
         {
-          "timestamp": 1796657272.0,
-          "version": "v1.22.1",
-          "versionCode": 102201,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.22.1_102201.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.22.1_102201.md",
-          "size": 65589663
-        },
-        {
           "timestamp": 1796674658.0,
           "version": "v1.23",
           "versionCode": 102300,
@@ -132,6 +124,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.24_102400.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.24_102400.md",
           "size": 66256647
+        },
+        {
+          "timestamp": 1797027773.0,
+          "version": "v1.25",
+          "versionCode": 102500,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.25_102500.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.25_102500.md",
+          "size": 66301790
         }
       ]
     },

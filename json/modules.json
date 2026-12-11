@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1797025466.526942
+    "timestamp": 1797026013.800858
   },
   "modules": [
     {
@@ -138,19 +138,20 @@
     {
       "id": "vddropbear",
       "name": "VD Dropbear",
-      "version": "v1.17",
-      "versionCode": 101700,
+      "version": "v1.18",
+      "versionCode": 101800,
       "author": "VD171",
       "description": "Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk. Independent of any other module. Port, binds, host keys, authorized keys, passwords, a hidden version banner and BFU/AFU start behaviour are all set from the WebUI. WARNING: logins default to a ROOT shell.",
       "added": 1794698472,
       "verified": true,
-      "timestamp": 1796912611.0,
-      "size": 2728809,
+      "timestamp": 1797025882.0,
+      "size": 2857582,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
         "magisk.permission.ACTION",
-        "kernelsu.permission.WEBUI"
+        "kernelsu.permission.WEBUI",
+        "mmrl.permission.WEBUI_CONFIG"
       ],
       "features": {
         "service": true,
@@ -168,14 +169,6 @@
       },
       "versions": [
         {
-          "timestamp": 1796144730.0,
-          "version": "v1.15.2",
-          "versionCode": 101502,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.15.2_101502.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.15.2_101502.md",
-          "size": 2651901
-        },
-        {
           "timestamp": 1796789742.0,
           "version": "v1.16",
           "versionCode": 101600,
@@ -190,6 +183,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.17_101700.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.17_101700.md",
           "size": 2728809
+        },
+        {
+          "timestamp": 1797025882.0,
+          "version": "v1.18",
+          "versionCode": 101800,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.18_101800.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.18_101800.md",
+          "size": 2857582
         }
       ]
     },
@@ -249,14 +250,14 @@
     {
       "id": "vdinstaller",
       "name": "VDInstaller",
-      "version": "v1.09",
-      "versionCode": 100900,
+      "version": "v1.10",
+      "versionCode": 101000,
       "author": "VD171",
       "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
       "verified": true,
       "added": 0,
-      "timestamp": 1796793099.0,
-      "size": 4102365,
+      "timestamp": 1797025631.0,
+      "size": 4155225,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -278,14 +279,6 @@
       },
       "versions": [
         {
-          "timestamp": 1796672356.0,
-          "version": "v1.07",
-          "versionCode": 100700,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.07_100700.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.07_100700.md",
-          "size": 4101372
-        },
-        {
           "timestamp": 1796675249.0,
           "version": "v1.08",
           "versionCode": 100800,
@@ -300,6 +293,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.09_100900.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.09_100900.md",
           "size": 4102365
+        },
+        {
+          "timestamp": 1797025631.0,
+          "version": "v1.10",
+          "versionCode": 101000,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.10_101000.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.10_101000.md",
+          "size": 4155225
         }
       ]
     }

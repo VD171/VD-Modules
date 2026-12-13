@@ -137,11 +137,11 @@ This repository is a static MMRL feed: its index and per-module metadata live as
 
 - **[COPG-VD](https://github.com/VD171/COPG-VD)**: global device fingerprint and Play Integrity spoofing, whole-device with per-app scope and a WebUI.
 - **[VDBackup](https://github.com/VD171/VD-Backup)**: full app and data backup and restore as root, driven entirely from a WebUI.
-- **[VDdropbear](https://github.com/VD171/VD-dropbear)**: a standalone, configurable rooted SSH server (Dropbear).
-- **[VDGoogle](https://github.com/VD171/VD-Google)**: your Google services (RCS, Wallet, Play Integrity attestations), read on your device through root.
+- **[VDdropbear](https://github.com/VD171/VD-dropbear)**: a standalone rooted SSH daemon (Dropbear).
+- **[VDGoogle](https://github.com/VD171/VD-Google)**: your Google services (RCS, Wallet, Play Integrity attestations), read on your device with no internet.
 - **[VDInstaller](https://github.com/VD171/VD-Installer)**: a frictionless root sideload installer for single, batch and split APKs, with a Play Protect verifier toggle and install-source spoofing.
 - **[VDInfos](https://github.com/VD171/VD-Infos)**: a device method debugger that reads each item through every method that can read it and compares them side by side.
-- **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate)**: a flashless, incremental self-update engine embedded into KernelSU/APatch/Magisk modules.
+- **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate)**: a flashless, incremental self-update engine embedded into KernelSU, APatch and Magisk modules.
 - **[deadhand](https://github.com/VD171/deadhand)**: a panic wipe that crypto-shreds FBE keys and factory-resets on a configurable key-hold.
 - **[vdantiroot-susfs](https://github.com/VD171/vdantiroot-susfs)**: a SUSFS LKM companion that hides root through SUSFS.
 - **[vienna-firmware](https://github.com/VD171/vienna-firmware)**: stock firmware for the Motorola Edge 60 Neo (vienna).

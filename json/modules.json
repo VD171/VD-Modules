@@ -9,21 +9,21 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1797354476.464999
+    "timestamp": 1797364147.824469
   },
   "modules": [
     {
       "id": "COPG-VD",
       "name": "COPG-VD",
-      "version": "v6.23-vd",
-      "versionCode": 602300,
+      "version": "v6.24.1-vd",
+      "versionCode": 602401,
       "author": "fork by VD171",
       "description": "Spoof your device.",
       "added": 1794586064,
       "support": "https://t.me/Priv8_VD",
       "verified": true,
-      "timestamp": 1797252657.0,
-      "size": 909454,
+      "timestamp": 1797363454.0,
+      "size": 916568,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -50,14 +50,6 @@
       },
       "versions": [
         {
-          "timestamp": 1796836577.0,
-          "version": "v6.21-vd",
-          "versionCode": 602100,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.21-vd_602100.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.21-vd_602100.md",
-          "size": 899197
-        },
-        {
           "timestamp": 1797027156.0,
           "version": "v6.22-vd",
           "versionCode": 602200,
@@ -72,6 +64,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.23-vd_602300.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.23-vd_602300.md",
           "size": 909454
+        },
+        {
+          "timestamp": 1797363454.0,
+          "version": "v6.24.1-vd",
+          "versionCode": 602401,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.24.1-vd_602401.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.24.1-vd_602401.md",
+          "size": 916568
         }
       ]
     },
@@ -100,7 +100,7 @@
         "webroot": true,
         "apks": true
       },
-      "stars": 133,
+      "stars": 134,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,

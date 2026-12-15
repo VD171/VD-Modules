@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1797291423.50492
+    "timestamp": 1797335713.946576
   },
   "modules": [
     {
@@ -40,7 +40,7 @@
         "zygisk": true,
         "webroot": true
       },
-      "stars": 202,
+      "stars": 203,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794586064,
@@ -100,7 +100,7 @@
         "webroot": true,
         "apks": true
       },
-      "stars": 134,
+      "stars": 133,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -138,14 +138,14 @@
     {
       "id": "vddropbear",
       "name": "VD Dropbear",
-      "version": "v1.18",
-      "versionCode": 101800,
+      "version": "v1.19",
+      "versionCode": 101900,
       "author": "VD171",
       "description": "Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk. Independent of any other module. Port, binds, host keys, authorized keys, passwords, a hidden version banner and BFU/AFU start behaviour are all set from the WebUI. WARNING: logins default to a ROOT shell.",
       "added": 1794698472,
       "verified": true,
-      "timestamp": 1797025882.0,
-      "size": 2857582,
+      "timestamp": 1797335336.0,
+      "size": 2853416,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -169,14 +169,6 @@
       },
       "versions": [
         {
-          "timestamp": 1796789742.0,
-          "version": "v1.16",
-          "versionCode": 101600,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.16_101600.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.16_101600.md",
-          "size": 2726717
-        },
-        {
           "timestamp": 1796912611.0,
           "version": "v1.17",
           "versionCode": 101700,
@@ -191,6 +183,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.18_101800.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.18_101800.md",
           "size": 2857582
+        },
+        {
+          "timestamp": 1797335336.0,
+          "version": "v1.19",
+          "versionCode": 101900,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.19_101900.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.19_101900.md",
+          "size": 2853416
         }
       ]
     },

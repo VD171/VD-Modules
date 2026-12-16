@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1797408661.648084
+    "timestamp": 1797431931.121898
   },
   "modules": [
     {
@@ -197,13 +197,13 @@
     {
       "id": "vdgoogle",
       "name": "VD Google",
-      "version": "v1.19.1",
-      "versionCode": 101901,
+      "version": "v1.19.2",
+      "versionCode": 101902,
       "author": "VD171",
       "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.",
       "added": 1794619623,
       "verified": true,
-      "timestamp": 1797398865.0,
+      "timestamp": 1797431572.0,
       "size": 4983043,
       "permissions": [
         "magisk.permission.SERVICE",
@@ -215,7 +215,7 @@
         "service": true,
         "webroot": true
       },
-      "stars": 174,
+      "stars": 175,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794619623,
@@ -224,14 +224,6 @@
         "build_metadata": "https://vd171.github.io/VD-Modules/modules/vdgoogle/track.yaml"
       },
       "versions": [
-        {
-          "timestamp": 1797244479.0,
-          "version": "v1.18.1",
-          "versionCode": 101801,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.18.1_101801.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.18.1_101801.md",
-          "size": 4973999
-        },
         {
           "timestamp": 1797396166.0,
           "version": "v1.19",
@@ -246,6 +238,14 @@
           "versionCode": 101901,
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.19.1_101901.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.19.1_101901.md",
+          "size": 4983043
+        },
+        {
+          "timestamp": 1797431572.0,
+          "version": "v1.19.2",
+          "versionCode": 101902,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.19.2_101902.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.19.2_101902.md",
           "size": 4983043
         }
       ]

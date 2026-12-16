@@ -3,14 +3,6 @@
   "timestamp": 1794483932.0,
   "versions": [
     {
-      "timestamp": 1796836445.0,
-      "version": "v1.16.3",
-      "versionCode": 101603,
-      "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16.3_101603.zip",
-      "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16.3_101603.md",
-      "size": 4812702
-    },
-    {
       "timestamp": 1797025345.0,
       "version": "v1.17",
       "versionCode": 101700,
@@ -25,6 +17,14 @@
       "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.18.1_101801.zip",
       "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.18.1_101801.md",
       "size": 4973999
+    },
+    {
+      "timestamp": 1797396166.0,
+      "version": "v1.19",
+      "versionCode": 101900,
+      "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.19_101900.zip",
+      "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.19_101900.md",
+      "size": 4982972
     }
   ]
 }

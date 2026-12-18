@@ -3,14 +3,6 @@
   "timestamp": 1795209158.0,
   "versions": [
     {
-      "timestamp": 1796675249.0,
-      "version": "v1.08",
-      "versionCode": 100800,
-      "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.08_100800.zip",
-      "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.08_100800.md",
-      "size": 4101783
-    },
-    {
       "timestamp": 1796793099.0,
       "version": "v1.09",
       "versionCode": 100900,
@@ -25,6 +17,14 @@
       "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.10_101000.zip",
       "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.10_101000.md",
       "size": 4155225
+    },
+    {
+      "timestamp": 1797617686.0,
+      "version": "v1.11",
+      "versionCode": 101100,
+      "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.11_101100.zip",
+      "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.11_101100.md",
+      "size": 4159866
     }
   ]
 }

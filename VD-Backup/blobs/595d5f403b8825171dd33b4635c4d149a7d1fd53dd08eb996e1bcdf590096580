@@ -1,6 +1,0 @@
-{
-  "arm64-v8a": {"url":"https://github.com/VD171/VD-Backup/releases/download/v1.26/assets-v1.26-arm64-v8a.tar.zst","sha256":"81561f32b54219ab65afb627508c17fa328de70a462ae47cfdb0dbc30b498a8b","size":40372635,"tools":["rclone","restic"]},
-  "armeabi-v7a": {"url":"https://github.com/VD171/VD-Backup/releases/download/v1.26/assets-v1.26-armeabi-v7a.tar.zst","sha256":"2ef2ee549a7a610918450d904f6e8a40300f3925f071ac81b5d6e03f87695e9e","size":40794811,"tools":["rclone","restic"]},
-  "x86": {"url":"https://github.com/VD171/VD-Backup/releases/download/v1.26/assets-v1.26-x86.tar.zst","sha256":"adf5e048bbd3634feaa143a8681f59889f219b1587ef14210befcc2c4347bdda","size":51812596,"tools":["rclone","restic"]},
-  "x86_64": {"url":"https://github.com/VD171/VD-Backup/releases/download/v1.26/assets-v1.26-x86_64.tar.zst","sha256":"3a6d42da0fda657ab9347ca83959cb9b37bc1654272927931f54b4a88c513cf1","size":49801243,"tools":["rclone","restic"]}
-}

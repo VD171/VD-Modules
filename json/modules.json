@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1797944442.083923
+    "timestamp": 1797977323.571828
   },
   "modules": [
     {
@@ -78,14 +78,14 @@
     {
       "id": "vdbackup",
       "name": "VDBackup",
-      "version": "v1.28.1",
-      "versionCode": 102801,
+      "version": "v1.29",
+      "versionCode": 102900,
       "author": "VD171",
       "description": "Full app and data backup & restore.",
       "verified": true,
       "added": 0,
-      "timestamp": 1797854446.0,
-      "size": 66835836,
+      "timestamp": 1797975699.0,
+      "size": 66838805,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -102,7 +102,7 @@
         "webroot": true,
         "apks": true
       },
-      "stars": 140,
+      "stars": 141,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -111,14 +111,6 @@
         "build_metadata": "https://vd171.github.io/VD-Modules/modules/vdbackup/track.yaml"
       },
       "versions": [
-        {
-          "timestamp": 1797525756.0,
-          "version": "v1.27",
-          "versionCode": 102700,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.27_102700.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.27_102700.md",
-          "size": 66793718
-        },
         {
           "timestamp": 1797618477.0,
           "version": "v1.28",
@@ -134,6 +126,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.28.1_102801.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.28.1_102801.md",
           "size": 66835836
+        },
+        {
+          "timestamp": 1797975699.0,
+          "version": "v1.29",
+          "versionCode": 102900,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.29_102900.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.29_102900.md",
+          "size": 66838805
         }
       ]
     },

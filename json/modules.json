@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1797978768.010808
+    "timestamp": 1797991890.065465
   },
   "modules": [
     {
@@ -199,14 +199,14 @@
     {
       "id": "vdgoogle",
       "name": "VD Google",
-      "version": "v1.20",
-      "versionCode": 102000,
+      "version": "v1.21",
+      "versionCode": 102100,
       "author": "VD171",
       "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.",
       "added": 1794619623,
       "verified": true,
-      "timestamp": 1797511369.0,
-      "size": 4991563,
+      "timestamp": 1797991808.0,
+      "size": 4995345,
       "permissions": [
         "magisk.permission.SERVICE",
         "kernelsu.permission.WEBUI",
@@ -227,14 +227,6 @@
       },
       "versions": [
         {
-          "timestamp": 1797398865.0,
-          "version": "v1.19.1",
-          "versionCode": 101901,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.19.1_101901.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.19.1_101901.md",
-          "size": 4983043
-        },
-        {
           "timestamp": 1797431572.0,
           "version": "v1.19.2",
           "versionCode": 101902,
@@ -249,6 +241,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.20_102000.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.20_102000.md",
           "size": 4991563
+        },
+        {
+          "timestamp": 1797991808.0,
+          "version": "v1.21",
+          "versionCode": 102100,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.21_102100.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.21_102100.md",
+          "size": 4995345
         }
       ]
     },
@@ -274,7 +274,7 @@
         "sepolicy": true,
         "webroot": true
       },
-      "stars": 54,
+      "stars": 55,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,

@@ -9,21 +9,21 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1798010995.680712
+    "timestamp": 1798019585.663772
   },
   "modules": [
     {
       "id": "COPG-VD",
       "name": "COPG-VD",
-      "version": "v6.25-vd",
-      "versionCode": 602500,
+      "version": "v6.26.1-vd",
+      "versionCode": 602601,
       "author": "fork by VD171",
       "description": "Spoof your device.",
       "added": 1794586064,
       "support": "https://t.me/Priv8_VD",
       "verified": true,
-      "timestamp": 1797652779.0,
-      "size": 919533,
+      "timestamp": 1798018287.0,
+      "size": 927299,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -40,7 +40,7 @@
         "zygisk": true,
         "webroot": true
       },
-      "stars": 212,
+      "stars": 211,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794586064,
@@ -49,14 +49,6 @@
         "build_metadata": "https://vd171.github.io/VD-Modules/modules/COPG-VD/track.yaml"
       },
       "versions": [
-        {
-          "timestamp": 1797252657.0,
-          "version": "v6.23-vd",
-          "versionCode": 602300,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.23-vd_602300.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.23-vd_602300.md",
-          "size": 909454
-        },
         {
           "timestamp": 1797363454.0,
           "version": "v6.24.1-vd",
@@ -72,6 +64,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.25-vd_602500.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.25-vd_602500.md",
           "size": 919533
+        },
+        {
+          "timestamp": 1798018287.0,
+          "version": "v6.26.1-vd",
+          "versionCode": 602601,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.26.1-vd_602601.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/COPG-VD/v6.26.1-vd_602601.md",
+          "size": 927299
         }
       ]
     },
@@ -102,7 +102,7 @@
         "webroot": true,
         "apks": true
       },
-      "stars": 141,
+      "stars": 142,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -274,7 +274,7 @@
         "sepolicy": true,
         "webroot": true
       },
-      "stars": 55,
+      "stars": 56,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,

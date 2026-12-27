@@ -39,7 +39,7 @@ jobs:
         run: |
           for f in json/*.json modules/*/update.json; do
             [ -e "$f" ] || continue
-            python3 -c "import json,sys; json.load(open('$f'))" && echo "ok $f"
+            python3 -c 'import json,sys; json.load(open(sys.argv[1]))' "$f" || { echo "invalid JSON: $f"; exit 1; }
           done
 
       - name: Index consistency (offline)

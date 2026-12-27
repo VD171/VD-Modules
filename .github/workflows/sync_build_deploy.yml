@@ -120,6 +120,15 @@ jobs:
       - name: Write latest versions to summary
         if: ${{ env.IS_SYNC != 'true' }}
         run: |
+          echo "::warning title=Sync skipped::modules.json was NOT re-indexed (run_sync was not Yes). Re-dispatch with -f run_sync=Yes to publish a new module version."
+          {
+            echo "## Sync skipped - modules.json NOT updated"
+            echo ""
+            echo "This run deployed Pages only. The MMRL index (modules.json) was not refreshed"
+            echo "because run_sync was not 'Yes' (and this was not the scheduled run)."
+            echo "To publish a new module version, re-dispatch with -f run_sync=Yes."
+            echo ""
+          } >> $GITHUB_STEP_SUMMARY
           mmrl-util index --list > latest_versions.md
           echo "## Latest Versions" >> $GITHUB_STEP_SUMMARY
           echo "$(cat latest_versions.md)" >> $GITHUB_STEP_SUMMARY

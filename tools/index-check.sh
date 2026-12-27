@@ -105,18 +105,8 @@ PY
 if [ "$OFFLINE" = "1" ]; then
   info "offline mode: skipping remote sync-source checks"
 else
-  for ty in modules/*/track.yaml; do
-    mid="$(sed -n 's/^id:[[:space:]]*//p' "$ty" | head -1)"
-    update_to="$(sed -n 's/^update_to:[[:space:]]*//p' "$ty" | head -1)"
-    [ -n "$update_to" ] || continue
-    src="$(curl -fsSL --max-time 25 "$update_to" 2>/dev/null || true)"
-    if [ -z "$src" ]; then
-      info "$mid: sync source unreachable, skipping freshness check ($update_to)"
-      continue
-    fi
-    # source max versionCode (single-version or versions[] shapes) vs feed head
-    read -r src_vc feed_head <<EOF
-$(printf '%s' "$src" | "$PY" - "$mid" 2>/dev/null <<'PY'
+  # a program in a variable, not a heredoc: a heredoc would take the stdin the JSON arrives on
+  PARSE_VC=$(cat <<'PY'
 import json, sys
 try:
     mid = sys.argv[1]
@@ -135,6 +125,18 @@ except Exception:
     pass
 PY
 )
+  for ty in modules/*/track.yaml; do
+    mid="$(sed -n 's/^id:[[:space:]]*//p' "$ty" | head -1)"
+    update_to="$(sed -n 's/^update_to:[[:space:]]*//p' "$ty" | head -1)"
+    [ -n "$update_to" ] || continue
+    src="$(curl -fsSL --max-time 25 "$update_to" 2>/dev/null || true)"
+    if [ -z "$src" ]; then
+      info "$mid: sync source unreachable, skipping freshness check ($update_to)"
+      continue
+    fi
+    # source max versionCode (single-version or versions[] shapes) vs feed head
+    read -r src_vc feed_head <<EOF
+$(printf '%s' "$src" | "$PY" -c "$PARSE_VC" "$mid" 2>/dev/null)
 EOF
     if [ -z "${src_vc:-}" ] || [ -z "${feed_head:-}" ]; then
       info "$mid: could not parse source/feed versionCode, skipping"

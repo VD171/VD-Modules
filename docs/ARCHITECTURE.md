@@ -1,6 +1,24 @@
 <!--
-  VD Modules: architecture and release pipeline.
-  Copyright (C) 2026  VD171. SPDX-License-Identifier: GPL-3.0-or-later
+  ======================================================================
+   VD Modules  ::  architecture and release pipeline
+   How a module release becomes an entry your root manager installs and keeps updated.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: GPL-3.0-or-later
+
+   Licensed under the GNU GPL-3.0-or-later. See the LICENSE file.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Site           : https://vd171.github.io/VD-Modules/
+   Source         : https://github.com/VD171/VD-Modules
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
 -->
 
 # VD Modules: architecture and pipeline

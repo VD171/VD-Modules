@@ -74,7 +74,7 @@ Installable and auto-updated through MMRL (above). WebUI-driven, for KernelSU, A
 
 | Module | What it does | GitHub | XDA | KernelSU |
 |---|---|---|---|---|
-| **COPG-VD** | Spoofs your device into a coherent, consistent fingerprint (props, manufacturer, Play Integrity), whole-device with per-app scope, from a WebUI. | [Repo](https://github.com/VD171/COPG-VD) | [Thread](https://xdaforums.com/t/COPG-VD.4807698/) | [Listing](https://modules.kernelsu.org/en/modules/COPG-VD/) |
+| **COPG-VD** | Spoofs your device into a coherent, consistent fingerprint (props, manufacturer), whole-device with per-app scope, from a WebUI. | [Repo](https://github.com/VD171/COPG-VD) | [Thread](https://xdaforums.com/t/COPG-VD.4807698/) | [Listing](https://modules.kernelsu.org/en/modules/COPG-VD/) |
 | **VD-Backup** | Full app and data backup and restore as root, driven entirely from a WebUI. | [Repo](https://github.com/VD171/VD-Backup) | [Thread](https://xdaforums.com/t/VD-Backup.4807267/) | [Listing](https://modules.kernelsu.org/en/modules/vdbackup/) |
 | **VD-dropbear** | A standalone, configurable rooted SSH server (Dropbear). | [Repo](https://github.com/VD171/VD-dropbear) | [Thread](https://xdaforums.com/t/VD-Dropbear.4808524/) | [Listing](https://modules.kernelsu.org/en/modules/vddropbear/) |
 | **VD-Installer** | Frictionless root sideload installer for single, batch and split APKs, with a Play Protect verifier toggle and install-source spoof, from a WebUI. | [Repo](https://github.com/VD171/VD-Installer) | [Thread](https://xdaforums.com/t/VD-Installer.4809504/) | [Listing](https://modules.kernelsu.org/en/modules/vdinstaller/) |
@@ -135,7 +135,7 @@ This repository is a static MMRL feed: its index and per-module metadata live as
 
 ## See also
 
-- **[COPG-VD](https://github.com/VD171/COPG-VD)**: global device fingerprint and Play Integrity spoofing, whole-device with per-app scope and a WebUI.
+- **[COPG-VD](https://github.com/VD171/COPG-VD)**: global device fingerprint spoofing, whole-device with per-app scope and a WebUI.
 - **[VDBackup](https://github.com/VD171/VD-Backup)**: full app and data backup and restore as root, driven entirely from a WebUI.
 - **[VDdropbear](https://github.com/VD171/VD-dropbear)**: a standalone rooted SSH daemon (Dropbear).
 - **[VDGoogle](https://github.com/VD171/VD-Google)**: your Google services (RCS, Wallet, Play Integrity attestations), read on your device via root.

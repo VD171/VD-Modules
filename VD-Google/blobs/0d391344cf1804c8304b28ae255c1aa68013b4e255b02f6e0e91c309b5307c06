@@ -1,0 +1,19 @@
+{
+  "abi": "arm64-v8a",
+  "generated_utc": "2026-12-24T23:27:47Z",
+  "policy": "sqlite3 is compiled from the official SQLite amalgamation (public domain), pinned and verified by sha256, with the Android NDK. It is linked only against bionic, there is no shared-library closure. The interactive-shell features (readline, ncurses) are not built. Audit: re-fetch the pinned amalgamation, verify its sha256, compile with the recorded flags and toolchain, and compare the binary sha256.",
+  "source": {
+    "type": "sqlite-amalgamation",
+    "version": "3.55.0",
+    "url": "https://sqlite.org/2026/sqlite-amalgamation-3550000.zip",
+    "zip_sha256": "c3408626159420e3096ff78825648787eb92e3e1250ecbae1ea096cfeb1fd782"
+  },
+  "build": {
+    "toolchain": "Android NDK 29.0.14206865 clang, api 26",
+    "cflags": "-O2 -ffunction-sections -fdata-sections -Wl,--gc-sections -DSQLITE_THREADSAFE=0 -DSQLITE_ENABLE_FTS5 -DSQLITE_ENABLE_RTREE -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_DBSTAT_VTAB -DSQLITE_OMIT_LOAD_EXTENSION",
+    "command": "clang $CFLAGS -o sqlite3 shell.c sqlite3.c -lm; llvm-strip sqlite3"
+  },
+  "files": [
+    {"path": "sqlite3", "bytes": 1817320, "sha256": "d6b3c6b3078bb272ea669a7392830c014ea70292428a5ecda0fe92e51e19f851"}
+  ]
+}

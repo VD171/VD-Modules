@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1798407431.519994
+    "timestamp": 1798481140.379192
   },
   "modules": [
     {
@@ -255,14 +255,14 @@
     {
       "id": "vdinstaller",
       "name": "VDInstaller",
-      "version": "v1.12",
-      "versionCode": 101200,
+      "version": "v1.13",
+      "versionCode": 101300,
       "author": "VD171",
       "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
       "verified": true,
       "added": 0,
-      "timestamp": 1798010486.0,
-      "size": 4165333,
+      "timestamp": 1798480786.0,
+      "size": 4200449,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -274,7 +274,7 @@
         "sepolicy": true,
         "webroot": true
       },
-      "stars": 57,
+      "stars": 56,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -283,14 +283,6 @@
         "build_metadata": "https://vd171.github.io/VD-Modules/modules/vdinstaller/track.yaml"
       },
       "versions": [
-        {
-          "timestamp": 1797025631.0,
-          "version": "v1.10",
-          "versionCode": 101000,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.10_101000.zip",
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.10_101000.md",
-          "size": 4155225
-        },
         {
           "timestamp": 1797617686.0,
           "version": "v1.11",
@@ -306,6 +298,14 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.12_101200.zip",
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.12_101200.md",
           "size": 4165333
+        },
+        {
+          "timestamp": 1798480786.0,
+          "version": "v1.13",
+          "versionCode": 101300,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.13_101300.zip",
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.13_101300.md",
+          "size": 4200449
         }
       ]
     }

@@ -1,0 +1,62 @@
+{
+  "_comment": "Per-ABI provenance for the bundled, pre-compiled binaries beside this file. Each binary's filename appears under binaries[].file; tooling/provenance-check.sh enforces presence. The aggregate module/bin/PROVENANCE.json carries the shared upstream/build context.",
+  "module": "vddropbear",
+  "abi": "x86_64",
+  "binaries": [
+    {
+      "file": "vddropbear",
+      "source": "https://github.com/mkj/dropbear",
+      "version": "DROPBEAR_2026.95",
+      "license": "MIT-style",
+      "sha256": "91165d122359150de3e5c36f3e4cc734b6d8d1096541fd45a18b9affc402e9fa",
+      "bytes": 284144,
+      "build_flags": "dynamic against bionic (no static-pie); patched (ident/authkeys/password-file/home); libtomcrypt+libtommath vendored in dropbear",
+      "toolchain": "Android NDK r29 (14206865), API 24",
+      "reproduce": "NDK=r29 bash scripts/build.sh"
+    },
+    {
+      "file": "dropbearkey",
+      "source": "https://github.com/mkj/dropbear",
+      "version": "DROPBEAR_2026.95",
+      "license": "MIT-style",
+      "sha256": "ecf028346f1451130d514510475d0fcbad3163056b1278f2c060de2af8e1fb05",
+      "bytes": 135384,
+      "build_flags": "dynamic against bionic (no static-pie); host/user keygen from the same dropbear build",
+      "toolchain": "Android NDK r29 (14206865), API 24",
+      "reproduce": "NDK=r29 bash scripts/build.sh"
+    },
+    {
+      "file": "sftp-server",
+      "source": "https://github.com/openssh/openssh-portable",
+      "version": "10.7p1",
+      "license": "BSD-style",
+      "sha256": "3e17b952e5143f8d2764db64528edc4e7142f15e5994b8efbb86ac2a3992b110",
+      "bytes": 153560,
+      "build_flags": "dynamic against bionic (no static-pie); built --without-openssl (builtin crypto), pw_gecos null-coalesce patch",
+      "toolchain": "Android NDK r29 (14206865), API 28",
+      "reproduce": "NDK=r29 bash scripts/build-bundles.sh"
+    },
+    {
+      "file": "scp",
+      "source": "https://github.com/openssh/openssh-portable",
+      "version": "10.7p1",
+      "license": "BSD-style",
+      "sha256": "9a310481860ee11d366b4772fef1fbeef898e1e7cfdea24c6da4abc0e4cddd12",
+      "bytes": 207792,
+      "build_flags": "dynamic against bionic (no static-pie); built --without-openssl",
+      "toolchain": "Android NDK r29 (14206865), API 28",
+      "reproduce": "NDK=r29 bash scripts/build-bundles.sh"
+    },
+    {
+      "file": "rsync",
+      "source": "https://github.com/RsyncProject/rsync",
+      "version": "3.5.2",
+      "license": "GPL-3.0-or-later",
+      "sha256": "2eaef984a1a550f461bce258edc2e3d93883f2b15a0b923e58a22aa873465bc6",
+      "bytes": 589104,
+      "build_flags": "dynamic against bionic (no static-pie); --with-included-popt --with-included-zlib; GPL binary, mere aggregation",
+      "toolchain": "Android NDK r29 (14206865), API 28",
+      "reproduce": "NDK=r29 bash scripts/build-bundles.sh"
+    }
+  ]
+}

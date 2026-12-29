@@ -31,11 +31,13 @@
 #       the update_to JSON in each track.yaml must advertise a versionCode
 #       at least as high as the feed head. A lower one means `mmrl-util sync`
 #       (append-only, higher-code-only) can never advance that module.
-#    5. The feed never runs more than WINDOW (default 3) versions behind the
-#       sync source: a bigger gap means sync has been failing silently.
+#    5. Every module with `enable: true` in its track.yaml is in the index. One
+#       that is not there yet is a note before the sync and a failure after it.
+#       After the sync, a source still ahead of the feed is a warning.
 #
 #  Env:
-#    INDEX_CHECK_OFFLINE=1   skip the remote sync-source checks (4 and 5)
+#    INDEX_CHECK_OFFLINE=1   skip the remote sync-source checks (4)
+#    INDEX_CHECK_SYNCED=1    the sync has just run: judge its result
 #    INDEX_CHECK_WINDOW=N    trailing-window size (default 3)
 # ======================================================================
 set -euo pipefail
@@ -45,6 +47,7 @@ cd "$(dirname "$0")/.."
 WINDOW="${INDEX_CHECK_WINDOW:-3}"
 OFFLINE="${INDEX_CHECK_OFFLINE:-0}"
 fail=0
+SYNCED="${INDEX_CHECK_SYNCED:-0}"
 err() { printf 'FAIL: %s\n' "$1" >&2; fail=1; }
 info() { printf 'info: %s\n' "$1"; }
 
@@ -101,7 +104,16 @@ for m in mods.get("modules", []):
 sys.exit(rc)
 PY
 
-# --- 4 & 5. sync-source freshness (remote) ---------------------------
+# --- 5. no enabled module is missing from the index ------------------
+for ty in modules/*/track.yaml; do
+  grep -qE '^enable:[[:space:]]*true' "$ty" || continue
+  mid="$(sed -n 's/^id:[[:space:]]*//p' "$ty" | head -1)"
+  "$PY" -c 'import json,sys; sys.exit(sys.argv[1] not in [m["id"] for m in json.load(open("json/modules.json"))["modules"]])' "$mid" && continue
+  if [ "$SYNCED" = 1 ]; then err "$mid: enabled in $ty and missing from json/modules.json"
+  else info "$mid: enabled and not in the index yet (the sync adds it)"; fi
+done
+
+# --- 4. sync-source freshness (remote) ---------------------------
 if [ "$OFFLINE" = "1" ]; then
   info "offline mode: skipping remote sync-source checks"
 else
@@ -145,7 +157,8 @@ EOF
     if [ "$src_vc" -lt "$feed_head" ]; then
       err "$mid: sync source versionCode $src_vc < feed head $feed_head (feed can never advance; fix track.yaml:update_to)"
     elif [ "$src_vc" -gt "$feed_head" ]; then
-      info "$mid: sync source $src_vc ahead of feed head $feed_head (sync pending)"
+      if [ "$SYNCED" = 1 ]; then printf '::warning title=Sync::%s: the source has %s and the feed stopped at %s\n' "$mid" "$src_vc" "$feed_head"
+      else info "$mid: sync source $src_vc ahead of feed head $feed_head (sync pending)"; fi
     else
       info "$mid: sync source level with feed head ($feed_head)"
     fi

@@ -27,7 +27,7 @@ VD Modules is a static MMRL repository, not an app, so an AI agent or any MMRL c
 
 ## The contract
 
-The feed is published to GitHub Pages at `https://vd171.github.io/VD-Modules/` and lives in the repository under [`json/`](../json/):
+The feed is published to GitHub Pages at `https://vd171.github.io/VD-Modules/` and lives in the repository under [`json/`](https://github.com/VD171/VD-Modules/tree/main/json):
 
 - `json/modules.json` is the index served to MMRL clients, the list of every flashable VD171 module with its metadata and the resolved latest release of each.
 - `json/config.json` is the repository descriptor (name, description, the rolling window size), the source of truth the index is built from.

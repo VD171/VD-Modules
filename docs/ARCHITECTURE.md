@@ -53,8 +53,9 @@ A new module version reaches users through five stages:
    asset: the flashable zip. The channel JSON that this repo follows is named
    per module in `modules/<id>/track.yaml` as `update_to`.
 
-2. **Sync.** Every six hours (cron `0 */6 * * *`) and on manual dispatch, the
-   `sync` job runs `mmrl-util sync`. For each module it reads `update_to`,
+2. **Sync.** Every six hours (cron `0 */6 * * *`), and on a manual dispatch with
+   `run_sync=Yes`, the `sync` job runs `mmrl-util sync`. A manual dispatch without
+   it only deploys the site. For each module it reads `update_to`,
    compares the advertised `versionCode` against the feed head, and **appends
    only versions whose versionCode is higher**. It downloads the asset into
    `modules/<id>/`, writes the per-version changelog `.md` when the source
@@ -74,7 +75,7 @@ A new module version reaches users through five stages:
 ### Cadence and window
 
 - The pipeline runs on a 6-hour cron, so a source release is visible in the feed
-  within at most six hours (sooner via manual `workflow_dispatch`).
+  within at most six hours (sooner via manual `workflow_dispatch` with `run_sync=Yes`).
 - The feed keeps a **trailing window of the 3 newest versions** per module.
   Older zips and changelogs age out as new ones are appended. Retained versions
   are contiguous by release order, newest last.
@@ -96,22 +97,15 @@ Two rules follow:
   asset present (a missing asset is what a 404 on the published `zipUrl` would
   be), checks that `update.json` and `modules.json` agree per module, and, with
   network access, fails when any sync source advertises a versionCode **below**
-  the feed head, or when the feed is running more than the window behind the
-  source. Run it offline with `INDEX_CHECK_OFFLINE=1` to skip the remote checks.
+  the feed head. It runs again after the sync, before the push: an enabled module
+  missing from the index stops the run, and a source still ahead of the feed is a
+  warning. Run it offline with `INDEX_CHECK_OFFLINE=1` to skip the remote checks.
 
-## Per-version changelog, and the COPG-VD exception
+## Per-version changelog
 
 When a source's channel JSON carries a `changelog` URL, sync writes a
-per-version `modules/<id>/<ver>.md` and links it from the feed. VD-Backup,
-VD-dropbear and VDGoogle do this, so every retained version shows its own notes.
-
-**COPG-VD is a documented exception.** Upstream serves a single rolling
-`CHANGELOG.md` rather than per-version notes, and the older retained COPG-VD
-versions were synced before that changelog was wired into its channel JSON, so
-their feed `changelog` field is empty by history. Newer COPG-VD versions do
-carry a per-version `.md` once the source advertises it. The empty entries age
-out of the trailing window on their own, they are expected, not a defect, and do
-not need backfilling.
+per-version `modules/<id>/<ver>.md` and links it from the feed. Every module does
+this, so every retained version shows its own notes.
 
 ---
 

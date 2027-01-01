@@ -9,7 +9,7 @@
   "description": "KernelSU, APatch and Magisk modules by VD171 (COPG-VD, VD-Backup, VD-dropbear, VD-Google, VDInstaller).",
   "metadata": {
     "version": 1,
-    "timestamp": 1798759366.29127
+    "timestamp": 1798784336.394077
   },
   "modules": [
     {
@@ -102,7 +102,7 @@
         "webroot": true,
         "apks": true
       },
-      "stars": 152,
+      "stars": 153,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -274,7 +274,7 @@
         "sepolicy": true,
         "webroot": true
       },
-      "stars": 57,
+      "stars": 58,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
